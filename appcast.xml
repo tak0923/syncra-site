@@ -4,6 +4,14 @@
     <title>SYNCRA</title>
     <language>ja</language>
     <item>
+      <title>SYNCRA 0.1.9 (11)</title>
+      <pubDate>Fri, 18 Dec 2026 07:53:19 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://tak0923.github.io/syncra-site/download/SYNCRA-0.1.9-11.zip" length="24740255" type="application/octet-stream" sparkle:edSignature="9WghNZmhiGl7P3W8BgD4h9wvfrmj0tkuLSJK1hXblc0Rl05uZh5zMSGgZqLEBFtlMEVHaX6gRCOz5sAyoObzAg==" />
+    </item>
+    <item>
       <title>SYNCRA 0.1.8 (10)</title>
       <pubDate>Tue, 10 Nov 2026 00:02:00 +0000</pubDate>
       <sparkle:version>10</sparkle:version>
